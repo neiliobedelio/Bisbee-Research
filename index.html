@@ -252,6 +252,17 @@ h2{font-size:var(--fs-3xl); margin-bottom:var(--sp-5);}
 .wine-step .k{display:block; font-size:9px; font-weight:var(--fw-bold); text-transform:uppercase; letter-spacing:.05em; color:var(--fg4); margin-bottom:1px;}
 .wine-step b{color:var(--fg1);}
 
+/* ============ INTEREST × PILLAR OVERLAP SLIDE ============ */
+.overlap-wrap{display:grid; grid-template-columns:1fr 1fr; gap:var(--sp-7); align-items:center; margin-top:var(--sp-4);}
+.radar-chart{width:100%; height:auto; display:block; max-width:400px; margin:0 auto;}
+.radar-legend{display:flex; gap:var(--sp-5); margin-top:var(--sp-2); justify-content:center; flex-wrap:wrap;}
+.radar-legend-item{display:flex; align-items:center; gap:6px; font-size:12px; font-weight:var(--fw-bold); color:var(--fg2);}
+.radar-swatch{width:11px; height:11px; border-radius:3px; flex-shrink:0;}
+.overlap-insights{display:flex; flex-direction:column; gap:var(--sp-3);}
+.insight-row{background:var(--bg); border:1px solid var(--border); border-left:4px solid var(--ic,var(--accent)); border-radius:var(--r-md); padding:var(--sp-3) var(--sp-4);}
+.insight-row .tag{font-size:10px; font-weight:var(--fw-bold); text-transform:uppercase; letter-spacing:.05em; color:var(--ic,var(--accent)); display:block; margin-bottom:3px;}
+.insight-row p{font-size:12.5px; line-height:1.45; color:var(--fg2); margin:0;}
+
 /* ============ NEXT STEPS SLIDE ============ */
 .next-list{list-style:none; margin-top:var(--sp-6); display:flex; flex-direction:column; gap:var(--sp-4); max-width:760px;}
 .next-list li{display:flex; gap:var(--sp-4); align-items:flex-start; font-size:var(--fs-base); color:var(--gg-gray-200); line-height:var(--lh-relaxed);}
@@ -888,7 +899,71 @@ h2{font-size:var(--fs-3xl); margin-bottom:var(--sp-5);}
   </div>
 </section>
 
-<!-- ============ SLIDE 14 — NEXT STEPS ============ -->
+<!-- ============ SLIDE 14 — INTEREST × PILLAR OVERLAP ============ -->
+<section class="slide">
+  <div class="slide-inner">
+    <div class="eyebrow">Strategy Synthesis</div>
+    <h2>Where persona interests and pillar strategy overlap</h2>
+    <p class="lede" style="margin-bottom:var(--sp-2);">A working read on how strongly each persona pulls toward each of the five brand pillars — built from their funnel hooks, journey maps, and comparison points earlier in this deck. This is a planning hypothesis to pressure-test in Phase 1, not measured research.</p>
+
+    <div class="overlap-wrap">
+      <div>
+        <svg class="radar-chart" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+          <!-- grid rings -->
+          <polygon points="200,160 247.55,194.55 229.4,250.45 170.6,250.45 152.45,194.55" fill="none" stroke="var(--border)" stroke-width="1"/>
+          <polygon points="200,110 295.1,179.1 258.8,290.9 141.2,290.9 104.9,179.1" fill="none" stroke="var(--border)" stroke-width="1"/>
+          <polygon points="200,60 342.65,163.65 288.2,331.35 111.8,331.35 57.35,163.65" fill="none" stroke="var(--border-strong)" stroke-width="1.25"/>
+          <!-- spokes -->
+          <line x1="200" y1="210" x2="200" y2="60" stroke="var(--border)" stroke-width="1"/>
+          <line x1="200" y1="210" x2="342.65" y2="163.65" stroke="var(--border)" stroke-width="1"/>
+          <line x1="200" y1="210" x2="288.2" y2="331.35" stroke="var(--border)" stroke-width="1"/>
+          <line x1="200" y1="210" x2="111.8" y2="331.35" stroke="var(--border)" stroke-width="1"/>
+          <line x1="200" y1="210" x2="57.35" y2="163.65" stroke="var(--border)" stroke-width="1"/>
+
+          <!-- persona polygons: Maya (elevation/sage), Walter (history/teal), Jordan (outdoor/blush) -->
+          <polygon points="200,120 285.6,182.2 288.2,331.35 129.44,307.08 157.2,196.1" fill="var(--p-elevation)" fill-opacity=".28" stroke="var(--p-elevation)" stroke-width="2.25"/>
+          <polygon points="200,60 271.3,186.8 226.5,246.4 120.6,319.2 171.5,200.7" fill="var(--p-history)" fill-opacity=".22" stroke="var(--p-history)" stroke-width="2.25"/>
+          <polygon points="200,150 257.06,191.46 270.56,307.08 138.26,294.945 57.35,163.65" fill="var(--p-outdoor)" fill-opacity=".24" stroke="var(--p-outdoor)" stroke-width="2.25"/>
+
+          <!-- axis labels -->
+          <text x="200" y="30" text-anchor="middle" font-size="13" font-weight="700" fill="var(--fg2)" font-family="var(--font-sans)">History</text>
+          <text x="378" y="152" text-anchor="start" font-size="13" font-weight="700" fill="var(--fg2)" font-family="var(--font-sans)">Creativity</text>
+          <text x="304" y="360" text-anchor="middle" font-size="13" font-weight="700" fill="var(--fg2)" font-family="var(--font-sans)">Elevation</text>
+          <text x="96" y="360" text-anchor="middle" font-size="13" font-weight="700" fill="var(--fg2)" font-family="var(--font-sans)">Authenticity</text>
+          <text x="22" y="152" text-anchor="start" font-size="13" font-weight="700" fill="var(--fg2)" font-family="var(--font-sans)">Outdoor Rec.</text>
+        </svg>
+        <div class="radar-legend">
+          <div class="radar-legend-item"><span class="radar-swatch" style="background:var(--p-elevation);"></span>Maya · Regional Drive</div>
+          <div class="radar-legend-item"><span class="radar-swatch" style="background:var(--p-history);"></span>Walter · Heritage</div>
+          <div class="radar-legend-item"><span class="radar-swatch" style="background:var(--p-outdoor);"></span>Jordan · Outdoor/Appreciate AZ</div>
+        </div>
+      </div>
+
+      <div class="overlap-insights">
+        <div class="insight-row" style="--ic:var(--gg-orange);">
+          <span class="tag">3-way overlap — highest leverage</span>
+          <p>Authenticity is the one pillar all three personas score highly on. Maya wants "not corporatized," Walter wants "a living museum, not staged," Jordan wants a place that isn't "heavily commercialized." Messaging built on Authenticity works across every campaign, not just one persona.</p>
+        </div>
+        <div class="insight-row" style="--ic:var(--p-elevation);">
+          <span class="tag">2-way overlap — Maya + Jordan</span>
+          <p>Elevation bridges the two non-Walter personas: cool mountain air matters whether you're escaping the heat for a weekend or planning a high-altitude trail day. A shared hook for "Escape to Elevation" content.</p>
+        </div>
+        <div class="insight-row" style="--ic:var(--fg4);">
+          <span class="tag">Single-persona anchors</span>
+          <p>History (Walter) and Outdoor Recreation (Jordan) are each essentially one persona's pillar — high specificity, lower cross-audience reach. Fine as dedicated content; don't expect it to pull double duty.</p>
+        </div>
+        <div class="insight-row" style="--ic:var(--p-creativity);">
+          <span class="tag">Weakest &amp; flattest pillar</span>
+          <p>Creativity scores lowest across all three personas — nobody's strongly pulled by it yet. It's exactly where the tagline exploration gap shows up again (Knowledge-Base/09-tagline-critique.md): the pillar needing the sharpest creative execution to earn attention on its own.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="source-row">Working synthesis, not measured data — scored from each persona's funnel hooks, journey-map content, and competitive-comparison quotes earlier in this deck (slides 6–13). Treat as a hypothesis to validate against the Phase 1 stakeholder roundtable and community survey.</div>
+  </div>
+</section>
+
+<!-- ============ SLIDE 15 — NEXT STEPS ============ -->
 <section class="slide dark">
   <div class="slide-inner">
     <div class="eyebrow">Next Steps</div>
