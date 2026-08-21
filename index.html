@@ -241,6 +241,21 @@ h2{font-size:var(--fs-3xl); margin-bottom:var(--sp-5);}
 .compare-card ul li::before{content:'—'; position:absolute; left:0; color:var(--fg4);}
 .compare-flag{font-size:10.5px; color:var(--fg4); font-style:italic; margin-top:auto; padding-top:var(--sp-2); border-top:1px dashed var(--border);}
 
+/* ============ AOT PERSONA ALIGNMENT MATRIX SLIDE ============ */
+.align-table{width:100%; border-collapse:collapse; font-size:12.5px; margin-top:var(--sp-5); table-layout:fixed;}
+.align-table th{text-align:left; font-size:10.5px; letter-spacing:.06em; text-transform:uppercase; color:var(--fg4); font-weight:var(--fw-bold); padding:var(--sp-2) var(--sp-3); border-bottom:2px solid var(--border-strong);}
+.align-table th:nth-child(1){width:19%;} .align-table th:nth-child(2){width:14%;} .align-table th:nth-child(3){width:33%;} .align-table th:nth-child(4){width:34%;}
+.align-table td{padding:var(--sp-3); border-bottom:1px solid var(--divider); vertical-align:top; line-height:var(--lh-normal); color:var(--fg2); font-size:11.5px;}
+.align-table tr:last-child td{border-bottom:none;}
+.align-table td.aot-cell .name{font-weight:var(--fw-bold); color:var(--fg1); font-size:13px; display:block;}
+.align-table td.aot-cell .stat{font-size:10px; color:var(--fg4); margin-top:3px; display:block; line-height:1.4;}
+.align-table td.bisbee-cell .persona-id{margin-bottom:0;}
+.align-table td.bisbee-cell .persona-segment{font-size:9.5px;}
+.align-table td.bisbee-cell .noname{font-size:11px; font-style:italic; color:var(--fg3); line-height:1.35;}
+.align-fit-tag{display:inline-block; font-size:9.5px; font-weight:var(--fw-bold); letter-spacing:.03em; text-transform:uppercase; padding:3px 9px; border-radius:var(--r-pill); color:var(--gg-gray-900); margin-bottom:6px;}
+.align-fit-tag.flag{background:var(--accent); color:#fff;}
+.align-table td.reality-cell{font-style:italic;}
+
 /* ============ WINE & LOCAL CRAFT ITINERARIES SLIDE ============ */
 .wine-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:var(--sp-3); margin-top:var(--sp-5);}
 .wine-card{
@@ -1015,7 +1030,53 @@ h2{font-size:var(--fs-3xl); margin-bottom:var(--sp-5);}
   </div>
 </section>
 
-<!-- ============ SLIDE 15 — WINE & LOCAL CRAFT ITINERARIES ============ -->
+<!-- ============ SLIDE 15 — AOT PERSONA ALIGNMENT MATRIX ============ -->
+<section class="slide soft">
+  <div class="slide-inner">
+    <div class="eyebrow">Persona Alignment · AOT Statewide Research</div>
+    <h2>Bisbee's personas vs. Arizona's high-value travelers</h2>
+    <p class="lede" style="margin-bottom:var(--sp-4);">AOT's 2022 study — <i>"Self-Care Seekers or the Wild Bunch? Arizona's High-Value Marketing Personas"</i> — surveyed 2,007+ travelers nationally to identify the five segments most likely to visit Arizona. Mapping them to Bisbee's local personas is what makes the city eligible for AOT matching funds, but the underlying survey data (demographics, quotes, stated motivations) shows the fit is real for some pairs and a stretch for others.</p>
+
+    <table class="align-table">
+      <tr><th>AOT persona (statewide)</th><th>Bisbee persona</th><th>Where it aligns</th><th>Reality check</th></tr>
+      <tr>
+        <td class="aot-cell"><span class="name">Natural History Lovers</span><span class="stat">n=912 &middot; avg age 44.8 &middot; 49% Millennial-or-younger &middot; Dominant motivation: Arts &amp; Culture</span></td>
+        <td class="bisbee-cell"><div class="persona-id"><div class="persona-avatar sm" style="--pa:var(--p-history);">W</div><div><div style="font-weight:var(--fw-bold); font-size:12.5px;">Walter</div><div class="persona-segment">Heritage &amp; Cultural Traveler</div></div></div></td>
+        <td><span class="align-fit-tag" style="background:var(--p-history);">Strong fit</span> Copper Queen Mine, the Smithsonian-affiliated Mining &amp; Historical Museum, and Bisbee's mining-era streets are exactly the "geographic, human, and biological significance" this segment travels for.</td>
+        <td class="reality-cell">AOT's real sample skews younger than assumed — 49% Millennial-or-younger, only 22.8% Boomer+. Walter's working profile calls him "likely older-skewing"; worth pressure-testing that in Phase 1 rather than defaulting to it.</td>
+      </tr>
+      <tr>
+        <td class="aot-cell"><span class="name">Luxury Travelers</span><span class="stat">n=866 &middot; HH income $237.6K &middot; 79% travel with spouse &middot; Dominant motivation: Luxury Experiences</span></td>
+        <td class="bisbee-cell"><span class="noname">No named Bisbee persona &mdash; referred to as the "Boutique/Alternative" segment</span></td>
+        <td><span class="align-fit-tag flag">Weakest fit</span> "Grit, Elevated" as an exclusive, unreplicable stay speaks to this group's real definition of luxury: quality of experience over cost of the room.</td>
+        <td class="reality-cell">53% of this segment wants 5-star hotels, 52% wants 4-star, and safety/pre-planned convenience rank above everything. That's a direct collision with the constraint the Alignment Report itself flags: limited 5-star inventory, reliance on historic inns and Airbnbs.</td>
+      </tr>
+      <tr>
+        <td class="aot-cell"><span class="name">Self-Care Seekers</span><span class="stat">n=1,401 &middot; avg age 40.2 &middot; 60% Millennial-or-younger &middot; Dominant motivation: Wellness</span></td>
+        <td class="bisbee-cell"><div class="persona-id"><div class="persona-avatar sm" style="--pa:var(--p-elevation);">M</div><div><div style="font-weight:var(--fw-bold); font-size:12.5px;">Maya</div><div class="persona-segment">Regional Drive Markets</div></div></div></td>
+        <td><span class="align-fit-tag" style="background:var(--p-elevation);">Intentional pivot</span> Relaxation and rejuvenation as the core motivator lines up with Maya's mid-week "workationer" positioning and the high-altitude escape narrative.</td>
+        <td class="reality-cell">AOT's literal segment centers on spa treatments as the trip centerpiece. The Alignment Report deliberately reframes this as "creative rejuvenation" &mdash; a values match, not a literal one. Bisbee has no spa/wellness-resort infrastructure to point to.</td>
+      </tr>
+      <tr>
+        <td class="aot-cell"><span class="name">Wild Bunch</span><span class="stat">n=1,219 &middot; 100% have children under 18 &middot; avg age 39.0 &middot; 86% married &middot; Dominant motivation: Family Togetherness</span></td>
+        <td class="bisbee-cell"><div class="persona-id"><div class="persona-avatar sm" style="--pa:var(--p-outdoor);">J</div><div><div style="font-weight:var(--fw-bold); font-size:12.5px;">Jordan</div><div class="persona-segment">Outdoor &amp; "Appreciate AZ" Visitor</div></div></div></td>
+        <td><span class="align-fit-tag flag">Needs validation</span> Both segments are drawn to outdoor recreation and both over-index on wanting to travel responsibly and respect the places they visit.</td>
+        <td class="reality-cell">The real Wild Bunch is a family-with-young-kids segment motivated by togetherness, relaxation, and explicitly "ease and convenience." Jordan's working profile is a solo/couple hiker-birder-mountain-biker motivated by stewardship. A steep, un-permitted historic stair climb reads as adventure to Jordan and as friction to a family with young kids — this is the pairing most worth pressure-testing first.</td>
+      </tr>
+      <tr>
+        <td class="aot-cell"><span class="name">Foodies Without Pretense</span><span class="stat">n=2,432 (largest sample) &middot; avg age 45.5 &middot; Dominant motivation: Culinary &amp; Food Scene</span></td>
+        <td class="bisbee-cell"><div class="persona-id"><div class="persona-avatar sm" style="--pa:var(--p-creativity);">S</div><div><div style="font-weight:var(--fw-bold); font-size:12.5px;">Sasha</div><div class="persona-segment">Arts &amp; Culture Traveler</div></div></div></td>
+        <td><span class="align-fit-tag" style="background:var(--p-creativity);">Strong fit</span> "Authentic, not fancy, complicated, or expensive" describes The Quarry, Caf&eacute; Roka, and Bisbee's microbreweries almost word for word.</td>
+        <td class="reality-cell">This segment also over-indexes on wanting to explore Native American/indigenous history and go hiking &mdash; an upsell Sasha's current itinerary doesn't capture yet. Consider a light cross-link into Walter's heritage content.</td>
+      </tr>
+    </table>
+
+    <div class="note-box" style="margin-top:var(--sp-5); max-width:none;"><b>So what:</b> three of the five pairings &mdash; Natural History Lovers, Self-Care Seekers, and Foodies Without Pretense &mdash; hold up well against the underlying survey data. The other two carry real friction the source Alignment Report doesn't fully resolve: <b>Luxury Travelers</b> has no named Bisbee persona and wants exactly the lodging inventory Bisbee lacks, and <b>Wild Bunch &rarr; Jordan</b> pairs a family-with-kids segment against a solo-stewardship persona built around a physically demanding stair climb. Both deserve first-in-line attention in Phase 1 validation.</div>
+    <div class="source-row">Sources: AZGCOT wild bunch.pdf &mdash; "Self-Care Seekers or the Wild Bunch? Arizona's High-Value Marketing Personas" (AOT research presentation, July 14, 2022) &middot; Bisbee Persona Synthesis &amp; AOT Alignment Report &middot; Knowledge-Base/02-target-audiences-and-personas.md</div>
+  </div>
+</section>
+
+<!-- ============ SLIDE 16 — WINE & LOCAL CRAFT ITINERARIES ============ -->
 <section class="slide soft">
   <div class="slide-inner">
     <div class="eyebrow">Stakeholder Priority · Wine &amp; Local Craft</div>
@@ -1065,7 +1126,7 @@ h2{font-size:var(--fs-3xl); margin-bottom:var(--sp-5);}
   </div>
 </section>
 
-<!-- ============ SLIDE 16 — INTEREST × PILLAR OVERLAP ============ -->
+<!-- ============ SLIDE 17 — INTEREST × PILLAR OVERLAP ============ -->
 <section class="slide">
   <div class="slide-inner">
     <div class="eyebrow">Strategy Synthesis</div>
@@ -1131,7 +1192,7 @@ h2{font-size:var(--fs-3xl); margin-bottom:var(--sp-5);}
   </div>
 </section>
 
-<!-- ============ SLIDE 17 — LOCAL EVENTS × PERSONAS ============ -->
+<!-- ============ SLIDE 18 — LOCAL EVENTS × PERSONAS ============ -->
 <section class="slide soft">
   <div class="slide-inner">
     <div class="eyebrow">Real Inventory · Not Hypothetical</div>
@@ -1240,7 +1301,7 @@ h2{font-size:var(--fs-3xl); margin-bottom:var(--sp-5);}
   </div>
 </section>
 
-<!-- ============ SLIDE 18 — TENTATIVE SCHEDULE ============ -->
+<!-- ============ SLIDE 19 — TENTATIVE SCHEDULE ============ -->
 <section class="slide soft">
   <div class="slide-inner">
     <div class="eyebrow">Tentative Program Schedule</div>
@@ -1330,7 +1391,7 @@ h2{font-size:var(--fs-3xl); margin-bottom:var(--sp-5);}
   </div>
 </section>
 
-<!-- ============ SLIDE 19 — NEXT STEPS ============ -->
+<!-- ============ SLIDE 20 — NEXT STEPS ============ -->
 <section class="slide dark">
   <div class="slide-inner">
     <div class="eyebrow">Next Steps</div>
